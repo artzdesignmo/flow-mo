@@ -22,8 +22,8 @@ Classic stable-fluids on the GPU (Stam 2003 / GPU Gems): double-buffered velocit
 
 Open `index.html` in a browser (WebGL required).
 
-## Part of OpenX
+## Part of Mountain Grey Lab
 
-Flow Mo is Project 11 of the [OpenX series](https://openx-mo.vercel.app/) — an open-source lab by [artzdesignmo](https://github.com/artzdesignmo). MIT licensed.
+Flow Mo is Project 11 of the [Mountain Grey Lab series](https://openx-mo.vercel.app/) — an open-source lab by [artzdesignmo](https://github.com/artzdesignmo). MIT licensed.
 
 ☕ [Buy Me a Coffee](https://buymeacoffee.com/whynotartmoney)
