@@ -1,4 +1,4 @@
-# Flow Mo — Interactive Fluid Playground
+# Flow — Interactive Fluid Playground
 
 A real-time GPU fluid simulation in the browser. Drag to stir colourful fluid — vortices, mixing, dye advection, all computed live with a Navier-Stokes solver.
 
