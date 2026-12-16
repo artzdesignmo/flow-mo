@@ -24,6 +24,6 @@ Open `index.html` in a browser (WebGL required).
 
 ## Part of Mountain Grey Lab
 
-Flow Mo is Project 11 of the [Mountain Grey Lab series](https://openx-mo.vercel.app/) — an open-source lab by [artzdesignmo](https://github.com/artzdesignmo). MIT licensed.
+Flow is Project 11 of the [Mountain Grey Lab series](https://openx-mo.vercel.app/) — an open-source lab by [artzdesignmo](https://github.com/artzdesignmo). MIT licensed.
 
 ☕ [Buy Me a Coffee](https://buymeacoffee.com/whynotartmoney)
